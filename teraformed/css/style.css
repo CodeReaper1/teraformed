@@ -4349,3 +4349,143 @@ display: none;
 #the-modal-custom-plugin-debug {
 display: none;
 }
+/* -------------------------------------------
+
+Modern Portfolio Redesign (Glassmorphism)
+
+------------------------------------------- */
+
+/* Gradient Overlay for better text readability */
+.mil-gradient-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.3) 50%, rgba(0,0,0,0.1) 100%);
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Glassmorphism Panel */
+.glass-panel {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    color: #fff;
+    max-width: 600px;
+    position: relative;
+    z-index: 2;
+    transform: translateY(0);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.glass-panel:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Modern Typography & Labels */
+.mil-labels-modern {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+.mil-label-modern {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.mil-label-modern.mil-accent-modern {
+    background: rgba(255, 152, 0, 0.2);
+    border-color: rgba(255, 152, 0, 0.4);
+    color: #FF9800;
+}
+.mil-label-icon {
+    font-size: 12px;
+}
+
+.mil-modern-title {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 30px;
+    color: #ffffff;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    letter-spacing: -1px;
+}
+@media screen and (max-width: 992px) {
+    .mil-modern-title {
+        font-size: 36px;
+    }
+    .glass-panel {
+        padding: 30px;
+        border-radius: 16px;
+    }
+}
+
+/* Modern Button */
+.mil-modern-btn {
+    background: #ffffff;
+    color: #000000;
+    border-radius: 50px;
+    padding: 0 24px 0 32px;
+    height: 60px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    box-shadow: 0 4px 15px rgba(255,255,255,0.2);
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    position: relative;
+    overflow: hidden;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+}
+.mil-modern-btn::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+    transform: translateX(-100%);
+    transition: transform 0.6s ease;
+}
+.mil-modern-btn:hover {
+    background: #FF9800;
+    color: #ffffff;
+    box-shadow: 0 8px 25px rgba(255, 152, 0, 0.4);
+    transform: translateY(-2px);
+}
+.mil-modern-btn:hover::after {
+    transform: translateX(100%);
+}
+.mil-custom-arrow {
+    margin-left: 15px;
+    transition: transform 0.3s ease;
+    stroke: currentColor;
+    background: transparent;
+    padding: 0;
+}
+.mil-modern-btn:hover .mil-custom-arrow {
+    transform: translateX(5px);
+    background: transparent;
+}
+
