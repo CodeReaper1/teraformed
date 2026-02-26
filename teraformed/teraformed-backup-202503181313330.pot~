@@ -1,0 +1,1283 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Teraformed Theme\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-02-22 18:06+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.7.1; wp-6.7.2\n"
+"X-Domain: teraformed"
+
+#: page-webDevelopment.php:39 page-webDevelopment.php:128 frontpage.php:26
+#: frontpage.php:227 page-digitalMarketing.php:38 page-digitalMarketing.php:123
+#: page-SEO.php:38 page-SEO.php:135
+msgid " "
+msgstr ""
+
+#: frontpage.php:227
+msgid "  F"
+msgstr ""
+
+#: frontpage.php:26
+msgid " all digital needs."
+msgstr ""
+
+#: page-webDevelopment.php:24 page-digitalMarketing.php:23
+msgid " and "
+msgstr ""
+
+#: frontpage.php:199
+msgid " deliver "
+msgstr ""
+
+#: page-digitalMarketing.php:124
+msgid " Let Us get this done for you."
+msgstr ""
+
+#: page-SEO.php:38
+msgid " Outrank Your Presence"
+msgstr ""
+
+#: frontpage.php:199
+msgid " results."
+msgstr ""
+
+#: page-digitalMarketing.php:133
+msgid " Strategy"
+msgstr ""
+
+#: frontpage.php:129
+msgid " The"
+msgstr ""
+
+#: page-services.php:112
+msgid " together. Ready "
+msgstr ""
+
+#: page-services.php:26
+msgid " we do "
+msgstr ""
+
+#: page-services.php:107
+msgid " your project into a success story."
+msgstr ""
+
+#: frontpage.php:144
+msgid " Your Vision"
+msgstr ""
+
+#: page-webDevelopment.php:56 page-webDevelopment.php:75
+#: page-webDevelopment.php:91 page-webDevelopment.php:107 frontpage.php:235
+#: frontpage.php:248 frontpage.php:261 frontpage.php:274 frontpage.php:287
+#: frontpage.php:300 page-digitalMarketing.php:55 page-digitalMarketing.php:71
+#: page-digitalMarketing.php:87 page-digitalMarketing.php:103 page-SEO.php:55
+#: page-SEO.php:76 page-SEO.php:93 page-SEO.php:111
+msgid "+"
+msgstr ""
+
+#: page-privacy-policy.php:43
+msgid ""
+", your login will persist for two weeks. If you log out of your account, the "
+"login cookies will be removed."
+msgstr ""
+
+#: page-webDevelopment.php:57 page-webDevelopment.php:76
+#: page-webDevelopment.php:92 page-webDevelopment.php:108 frontpage.php:236
+#: frontpage.php:249 frontpage.php:262 frontpage.php:275 frontpage.php:288
+#: frontpage.php:301 page-digitalMarketing.php:56 page-digitalMarketing.php:72
+#: page-digitalMarketing.php:88 page-digitalMarketing.php:104 page-SEO.php:56
+#: page-SEO.php:77 page-SEO.php:94 page-SEO.php:112
+msgid "-"
+msgstr ""
+
+#: page-webDevelopment.php:240 page-digitalMarketing.php:215 page-SEO.php:248
+msgid "130% Increase in Conversions"
+msgstr ""
+
+#: page-webDevelopment.php:266 page-digitalMarketing.php:241 page-SEO.php:274
+msgid "180% Increase in Conversions"
+msgstr ""
+
+#: page-webDevelopment.php:135 page-digitalMarketing.php:130 page-SEO.php:142
+msgid "1st"
+msgstr ""
+
+#: page-webDevelopment.php:253 page-digitalMarketing.php:228 page-SEO.php:261
+msgid "220% Increase in Conversions"
+msgstr ""
+
+#: page-webDevelopment.php:153 page-digitalMarketing.php:148 page-SEO.php:160
+msgid "2nd"
+msgstr ""
+
+#: page-webDevelopment.php:265 page-digitalMarketing.php:240 page-SEO.php:273
+msgid "30x Return on Investment"
+msgstr ""
+
+#: page-webDevelopment.php:239 page-digitalMarketing.php:214 page-SEO.php:247
+msgid "37x Return on Investment"
+msgstr ""
+
+#: page-webDevelopment.php:171 page-digitalMarketing.php:166 page-SEO.php:178
+msgid "3rd"
+msgstr ""
+
+#: page-webDevelopment.php:252 page-digitalMarketing.php:227 page-SEO.php:260
+msgid "47x Return on Investment"
+msgstr ""
+
+#: page-webDevelopment.php:189 page-SEO.php:196
+msgid "4th"
+msgstr ""
+
+#: frontpage.php:227
+msgid "A"
+msgstr ""
+
+#: page-SEO.php:83
+msgid ""
+"A crucial part of conversions through SEO is matching your content with the "
+"intent behind the user’s search, which leads to increasing the chances of "
+"turning visitors into customers."
+msgstr ""
+
+#. Description of the theme
+msgid "A description of your theme"
+msgstr ""
+
+#: frontpage.php:279
+msgid ""
+"A larger SEO budget affects speed optimization, building backlinks, and "
+"ranking. Simply said, it is worth it on a lower budget, it may just take "
+"several additional months to see significant results."
+msgstr ""
+
+#: frontpage.php:191
+msgid "A/B Testing implementation"
+msgstr ""
+
+#: page-webDevelopment.php:26 page-digitalMarketing.php:25 page-SEO.php:25
+msgid "About service"
+msgstr ""
+
+#: page-webDevelopment.php:88 page-services.php:55
+msgid "Accessibility & SEO First"
+msgstr ""
+
+#: page-webDevelopment.php:250 page-digitalMarketing.php:225 page-SEO.php:258
+msgid "Accessories Store"
+msgstr ""
+
+#: page-digitalMarketing.php:68 page-services.php:84
+msgid "AD Creation"
+msgstr ""
+
+#: frontpage.php:190
+msgid "Ad Creation"
+msgstr ""
+
+#: single-portfolio.php:118
+msgid "All projects"
+msgstr ""
+
+#: page-privacy-policy.php:27
+msgid ""
+"An anonymized string created from your email address (also called a hash) "
+"may be provided to the Gravatar service to see if you are using it. The "
+"Gravatar service privacy policy is available here: https://automattic."
+"com/privacy/. After approval of your comment, your profile picture is "
+"visible to the public in the context of your comment."
+msgstr ""
+
+#: page-digitalMarketing.php:38
+msgid "and "
+msgstr ""
+
+#: page-services.php:80
+msgid "and Content Management"
+msgstr ""
+
+#: page-digitalMarketing.php:38
+msgid "Approach"
+msgstr ""
+
+#: frontpage.php:259
+msgid "Are SEO services worth the cost?"
+msgstr ""
+
+#: page-privacy-policy.php:51
+msgid ""
+"Articles on this site may include embedded content (e.g. videos, images, "
+"articles, etc.). Embedded content from other websites behaves in the exact "
+"same way as if the visitor has visited the other website."
+msgstr ""
+
+#: page-webDevelopment.php:129
+msgid ""
+"At our agency, we have a unique approach to web design and development. "
+msgstr ""
+
+#: page-SEO.php:39
+msgid ""
+"At our agency, we have a unique approach towards the search engine "
+"optimization. We believe in optimizing not only to look great on paper, but "
+"to bring results and growth as well."
+msgstr ""
+
+#: page-SEO.php:136
+msgid "At our agency, we take a results-driven approach to SEO. "
+msgstr ""
+
+#: frontpage.php:189
+msgid "Audience + Competitor Research"
+msgstr ""
+
+#: single.php:76
+msgid "Author: &nbsp;"
+msgstr ""
+
+#: page-SEO.php:100
+msgid ""
+"Authority is about how reputable your website is within your industry. This "
+"can be established through quality backlinks from authoritative sites, "
+"mentions from recognized industry leaders, and producing content that is "
+"widely shared and cited."
+msgstr ""
+
+#: page-services.php:26
+msgid "best"
+msgstr ""
+
+#: single.php:49 footer.php:37
+msgid "Blog"
+msgstr ""
+
+#: frontpage.php:192 page-digitalMarketing.php:100 page-services.php:86
+msgid "Budget Optimization"
+msgstr ""
+
+#: single.php:74
+msgid "Category: &nbsp;"
+msgstr ""
+
+#: page-digitalMarketing.php:151
+msgid "Choose a Plan"
+msgstr ""
+
+#: single-portfolio.php:44
+msgid "Client: &nbsp;"
+msgstr ""
+
+#: page-privacy-policy.php:25
+msgid "Comments"
+msgstr ""
+
+#: page-webDevelopment.php:53 page-services.php:53
+msgid "Competitive Rates"
+msgstr ""
+
+#: footer.php:34 page-contact.php:19
+msgid "Contact"
+msgstr ""
+
+#. Name of the template
+#: page-contact.php:2
+msgid "Contact Page Template"
+msgstr ""
+
+#: page-services.php:113
+msgid "Contact us"
+msgstr ""
+
+#: page-digitalMarketing.php:169
+msgid "Content & Copy"
+msgstr ""
+
+#: page-digitalMarketing.php:23
+msgid "Content Management"
+msgstr ""
+
+#: frontpage.php:85
+msgid "Content Strategy & Optimization"
+msgstr ""
+
+#: page-SEO.php:73 page-services.php:69
+msgid "Conversions"
+msgstr ""
+
+#: footer.php:48
+msgid "Cookie Policy"
+msgstr ""
+
+#: page-privacy-policy.php:40
+msgid "Cookies"
+msgstr ""
+
+#: page-digitalMarketing.php:133
+msgid "Creating a "
+msgstr ""
+
+#: page-webDevelopment.php:72 page-services.php:54
+msgid "Custom Development"
+msgstr ""
+
+#: single.php:75
+msgid "Date: &nbsp;"
+msgstr ""
+
+#: page-webDevelopment.php:104 page-services.php:56
+msgid "Dedicated Hosting & Support"
+msgstr ""
+
+#: page-webDevelopment.php:24
+msgid "Design"
+msgstr ""
+
+#: frontpage.php:153
+msgid "Designing and Building"
+msgstr ""
+
+#: page-webDevelopment.php:24 page-services.php:50
+msgid "Development"
+msgstr ""
+
+#: page-webDevelopment.php:174
+msgid "Development & Testing"
+msgstr ""
+
+#: page-digitalMarketing.php:23
+msgid "Digital "
+msgstr ""
+
+#. Name of the template
+#: page-digitalMarketing.php:2
+msgid "Digital Marketing"
+msgstr ""
+
+#: page-services.php:80
+msgid "Digital Marketing "
+msgstr ""
+
+#: frontpage.php:182
+msgid "Digital Marketing & Content Moderation"
+msgstr ""
+
+#: page-webDevelopment.php:138
+msgid "Discovery & Planning"
+msgstr ""
+
+#: frontpage.php:272
+msgid "Does SEO really work for small businesses?"
+msgstr ""
+
+#: page-SEO.php:38
+msgid "Don't "
+msgstr ""
+
+#: page-privacy-policy.php:50
+msgid "Embedded Content From Other Websites"
+msgstr ""
+
+#: page-SEO.php:23
+msgid "Engine"
+msgstr ""
+
+#: frontpage.php:185
+msgid ""
+"Everything is delivered based on the scale and the goals. PPC strategies "
+"vary in size and industry. We help you make sense of it all."
+msgstr ""
+
+#: frontpage.php:199
+msgid "exceptional"
+msgstr ""
+
+#: page-webDevelopment.php:39
+msgid "Experience "
+msgstr ""
+
+#: page-SEO.php:90 page-services.php:70
+msgid "Expertise & Authority"
+msgstr ""
+
+#: frontpage.php:223
+msgid "FAQ"
+msgstr ""
+
+#: page-webDevelopment.php:128 page-digitalMarketing.php:123 page-SEO.php:135
+msgid "for innovative "
+msgstr ""
+
+#: page-privacy-policy.php:67
+msgid ""
+"For users that register on our website (if any), we also store the personal "
+"information they provide in their user profile. All users can see, edit, or "
+"delete their personal information at any time (except they cannot change "
+"their username). Website administrators can also see and edit that "
+"information."
+msgstr ""
+
+#: frontpage.php:134
+msgid "for you."
+msgstr ""
+
+#: frontpage.php:87
+msgid "Free SEO audit + strategy"
+msgstr ""
+
+#: page-digitalMarketing.php:124
+msgid "From Website copywriting to blog posts "
+msgstr ""
+
+#. Name of the template
+#: frontpage.php:2
+msgid "Front Page Template"
+msgstr ""
+
+#: page-SEO.php:108
+msgid "Functionality & Speed"
+msgstr ""
+
+#: page-services.php:71
+msgid "Functionality Speed"
+msgstr ""
+
+#: frontpage.php:135
+msgid "Get a free AUDIT!"
+msgstr ""
+
+#: footer.php:25
+msgid "Home"
+msgstr ""
+
+#: page-webDevelopment.php:19 page-digitalMarketing.php:19 page-SEO.php:19
+#: single-portfolio.php:26 single.php:48 page-contact.php:18
+#: page-services.php:23
+msgid "Homepage"
+msgstr ""
+
+#: page-privacy-policy.php:65
+msgid "How Long We Retain Your Data"
+msgstr ""
+
+#: frontpage.php:246
+msgid "How much does a web development agency charge?"
+msgstr ""
+
+#. URI of the theme
+#. Author URI of the theme
+msgid "http://yourwebsite.com"
+msgstr ""
+
+#: page-privacy-policy.php:44
+msgid ""
+"If you edit or publish an article, an additional cookie will be saved in "
+"your browser. This cookie includes no personal data and simply indicates the "
+"post ID of the article you just edited. It expires after 1 day."
+msgstr ""
+
+#: page-privacy-policy.php:74
+msgid ""
+"If you have an account on this site, or have left comments, you can request "
+"to receive an exported file of the personal data we hold about you, "
+"including any data you have provided to us. You can also request that we "
+"erase any personal data we hold about you. This does not include any data we "
+"are obliged to keep for administrative, legal, or security purposes."
+msgstr ""
+
+#: page-privacy-policy.php:41
+msgid ""
+"If you leave a comment on our site you may opt-in to saving your name, email "
+"address and website in cookies. These are for your convenience so that you "
+"do not have to fill in your details again when you leave another comment. "
+"These cookies will last for one year."
+msgstr ""
+
+#: page-privacy-policy.php:66
+msgid ""
+"If you leave a comment, the comment and its metadata are retained "
+"indefinitely. This is so we can recognize and approve any follow-up comments "
+"automatically instead of holding them in a moderation queue."
+msgstr ""
+
+#: page-privacy-policy.php:59
+msgid ""
+"If you request a password reset, your IP address will be included in the "
+"reset email."
+msgstr ""
+
+#: page-privacy-policy.php:34
+msgid ""
+"If you upload images to the website, you should avoid uploading images with "
+"embedded location data (EXIF GPS) included. Visitors to the website can "
+"download and extract any location data from images on the website."
+msgstr ""
+
+#: page-privacy-policy.php:42
+msgid ""
+"If you visit our login page, we will set a temporary cookie to determine if "
+"your browser accepts cookies. This cookie contains no personal data and is "
+"discarded when you close your browser."
+msgstr ""
+
+#: page-services.php:112
+msgid "impact"
+msgstr ""
+
+#: page-digitalMarketing.php:183
+msgid "individual Meeting"
+msgstr ""
+
+#: page-webDevelopment.php:207 page-SEO.php:214
+msgid "individual solution"
+msgstr ""
+
+#: page-digitalMarketing.php:169
+msgid "Initiate"
+msgstr ""
+
+#: page-webDevelopment.php:64
+msgid "Keeping the standard high while keeping it affordable."
+msgstr ""
+
+#: frontpage.php:80
+msgid "Keyword & Competitor Research"
+msgstr ""
+
+#: page-SEO.php:163
+msgid "Keyword Research & Strategy"
+msgstr ""
+
+#: page-webDevelopment.php:192
+msgid "Launch & Support"
+msgstr ""
+
+#: frontpage.php:162
+msgid "Launch and Growth"
+msgstr ""
+
+#: page-services.php:81
+msgid "Let us handle everything concerning digital marketing for you."
+msgstr ""
+
+#: page-digitalMarketing.php:39
+msgid ""
+"Let us handle everything concerning digital marketing for you. We help you "
+"figure out the right platforms, types of ads, content, and audience to build "
+"a winning ads strategy."
+msgstr ""
+
+#: page-SEO.php:38
+msgid "Let Your Competitors"
+msgstr ""
+
+#: page-contact.php:30
+msgid "Let's "
+msgstr ""
+
+#: page-services.php:112
+msgid "Let’s make an "
+msgstr ""
+
+#: page-digitalMarketing.php:154
+msgid ""
+"Likes, Followers, & Interaction is key when it comes to growing your brand "
+"on social media."
+msgstr ""
+
+#: page-SEO.php:199
+msgid "Link Building & Off-Page SEO"
+msgstr ""
+
+#: frontpage.php:83
+msgid "Link Building & Outreach"
+msgstr ""
+
+#: frontpage.php:84
+msgid "Local SEO for Targeted Growth"
+msgstr ""
+
+#: page-services.php:107
+msgid "Looking to make your mark? We'll help you turn "
+msgstr ""
+
+#: page-webDevelopment.php:262 page-digitalMarketing.php:237 page-SEO.php:270
+msgid "Manekin"
+msgstr ""
+
+#: page-digitalMarketing.php:23
+msgid "Marketing"
+msgstr ""
+
+#: page-privacy-policy.php:33
+msgid "Media"
+msgstr ""
+
+#: single-portfolio.php:53
+msgid "Meet The Venture"
+msgstr ""
+
+#: single-portfolio.php:122
+msgid "Next project"
+msgstr ""
+
+#: page-webDevelopment.php:159
+msgid ""
+"Next, we create wireframes and prototypes to visualize your website's "
+"structure, ensuring a seamless user experience."
+msgstr ""
+
+#: page-webDevelopment.php:81
+msgid ""
+"No templates, only complete websites and asset designs created to your "
+"liking and targeted audience."
+msgstr ""
+
+#: frontpage.php:81 page-SEO.php:181
+msgid "On-Page Optimization"
+msgstr ""
+
+#: page-digitalMarketing.php:172
+msgid ""
+"Once the media & copy is approved, we'll get everything schedule & posted to "
+"your social media pages."
+msgstr ""
+
+#: frontpage.php:154
+msgid ""
+"Once the plan is formed, our wonderful team will construct a solid and well-"
+"responsive website. You will receive updates as we align your expectations."
+msgstr ""
+
+#: page-webDevelopment.php:237 page-digitalMarketing.php:212 page-SEO.php:245
+msgid "Online Pharmacy"
+msgstr ""
+
+#: page-SEO.php:23 page-services.php:65
+msgid "Optimization"
+msgstr ""
+
+#: page-SEO.php:52 page-services.php:68
+msgid "Organic Traffic"
+msgstr ""
+
+#: page-SEO.php:61
+msgid ""
+"Organic traffic is often a person that actively searches for something "
+"specific, which means they are further along in the buying process. These "
+"visitors are more likely to convert if the content they find matches their "
+"needs."
+msgstr ""
+
+#: page-digitalMarketing.php:38
+msgid "Our "
+msgstr ""
+
+#: page-digitalMarketing.php:93
+msgid ""
+"Our professionals will handle all social media content and help you grow "
+"your business"
+msgstr ""
+
+#: frontpage.php:36
+msgid "Our Services"
+msgstr ""
+
+#: page-services.php:28
+msgid "Our services"
+msgstr ""
+
+#: frontpage.php:77
+msgid ""
+"Our team will select the right keywords for your business allowing you to "
+"attract the right audience and rank higher."
+msgstr ""
+
+#: page-privacy-policy.php:19
+msgid "Our website address is: "
+msgstr ""
+
+#: page-webDevelopment.php:97
+msgid ""
+"Our websites don’t rely on templates – we approach all projects with an SEO-"
+"first perspective focused on driving conversions."
+msgstr ""
+
+#. Name of the template
+#: 404.php:2
+msgid "page 404"
+msgstr ""
+
+#: page-SEO.php:117
+msgid ""
+"Page load time is a major factor in SEO. A slow website can negatively "
+"impact user experience, leading to higher bounce rates and lower rankings. "
+"Speed is a direct ranking factor in Google’s algorithm, particularly for "
+"mobile searches."
+msgstr ""
+
+#: page-digitalMarketing.php:61
+msgid ""
+"Pay Per Click is the essential for successful business. We can do the tests "
+"to determine exactly what type of content, audience, and platforms convert "
+"best."
+msgstr ""
+
+#: page-webDevelopment.php:236 page-digitalMarketing.php:211 page-SEO.php:244
+msgid "Phyto Life"
+msgstr ""
+
+#: frontpage.php:40 single-portfolio.php:27 footer.php:28
+msgid "Portfolio"
+msgstr ""
+
+#. Name of the template
+#: page-portfoliomain.php:2
+msgid "Portfolio Page Main Template"
+msgstr ""
+
+#: page-digitalMarketing.php:52 page-services.php:83
+msgid "PPC"
+msgstr ""
+
+#: frontpage.php:305
+msgid ""
+"PPC is  essential element if you're looking to build brand awareness. PPC "
+"makes it possible to target a specific audience that may include age,country,"
+"gender e.t.c."
+msgstr ""
+
+#: frontpage.php:292
+msgid ""
+"PPC, also known as pay-per-click is a process of running online "
+"advertisements, most common, and hence the term pay-per-click involves "
+"paying an online platform every time a user sees or clicks on your ad."
+msgstr ""
+
+#: single-portfolio.php:114
+msgid "Prev project"
+msgstr ""
+
+#: page-webDevelopment.php:128 page-digitalMarketing.php:123 page-SEO.php:135
+msgid "prices"
+msgstr ""
+
+#. Name of the template
+#: page-privacy-policy.php:2 page-privacy-policy.php:14 footer.php:46
+msgid "Privacy Policy"
+msgstr ""
+
+#: page-webDevelopment.php:39
+msgid "Professional "
+msgstr ""
+
+#: frontpage.php:121
+msgid "Professionals focused on growing your brand."
+msgstr ""
+
+#: single-portfolio.php:59
+msgid "Project Goal"
+msgstr ""
+
+#: frontpage.php:227
+msgid "Q"
+msgstr ""
+
+#: page-SEO.php:65
+msgid ""
+"Ranking high gives your site credibility. Users often trust organic search "
+"results more than sponsored ads, especially when your site appears "
+"consistently throughout different keywords and topics."
+msgstr ""
+
+#: frontpage.php:197 frontpage.php:441 single.php:135 page-services.php:59
+#: page-services.php:74 page-services.php:89
+msgid "Read more"
+msgstr ""
+
+#: page-webDevelopment.php:128 page-digitalMarketing.php:123 page-SEO.php:135
+msgid "Reasonable "
+msgstr ""
+
+#: frontpage.php:388
+msgid "Recent Blogposts:"
+msgstr ""
+
+#: frontpage.php:193
+msgid "Reporting +Tracking"
+msgstr ""
+
+#: frontpage.php:227
+msgid "requently"
+msgstr ""
+
+#: page-webDevelopment.php:263 page-digitalMarketing.php:238 page-SEO.php:271
+msgid "Restaurant Chain"
+msgstr ""
+
+#: single-portfolio.php:71
+msgid "Results"
+msgstr ""
+
+#: page-webDevelopment.php:249 page-digitalMarketing.php:224 page-SEO.php:257
+msgid "Robin Ruth"
+msgstr ""
+
+#: frontpage.php:53
+msgid "Scroll down - Scroll down - "
+msgstr ""
+
+#: page-SEO.php:23
+msgid "Search "
+msgstr ""
+
+#: page-services.php:65
+msgid "Search Engine "
+msgstr ""
+
+#: frontpage.php:73
+msgid "Search Engine Optimization"
+msgstr ""
+
+#. Name of the template
+#: page-SEO.php:2
+msgid "SEO"
+msgstr ""
+
+#: page-SEO.php:145
+msgid "SEO Audit & Analysis"
+msgstr ""
+
+#: page-SEO.php:135
+msgid "SEO solutions"
+msgstr ""
+
+#: page-webDevelopment.php:22 page-digitalMarketing.php:21 page-SEO.php:21
+msgid "Service"
+msgstr ""
+
+#: page-webDevelopment.php:20 page-digitalMarketing.php:20 page-SEO.php:20
+#: footer.php:31 page-services.php:24
+msgid "Services"
+msgstr ""
+
+#. Name of the template
+#: page-services.php:2
+msgid "Services Template"
+msgstr ""
+
+#: single.php:99
+msgid "Similar Publications:"
+msgstr ""
+
+#. Name of the template
+#: single-portfolio.php:2
+msgid "Single Portfolio"
+msgstr ""
+
+#: frontpage.php:227
+msgid "sked"
+msgstr ""
+
+#: page-digitalMarketing.php:84 page-services.php:85
+msgid "Social Media Management"
+msgstr ""
+
+#: page-webDevelopment.php:128 page-digitalMarketing.php:123
+msgid "solutions"
+msgstr ""
+
+#: page-digitalMarketing.php:130 page-digitalMarketing.php:148
+#: page-digitalMarketing.php:166
+msgid "Step"
+msgstr ""
+
+#: page-webDevelopment.php:135 page-webDevelopment.php:153
+#: page-webDevelopment.php:171 page-webDevelopment.php:189 page-SEO.php:142
+#: page-SEO.php:160 page-SEO.php:178 page-SEO.php:196
+msgid "step"
+msgstr ""
+
+#: single-portfolio.php:65
+msgid "Steps Taken"
+msgstr ""
+
+#: footer.php:10
+msgid "Subscribe our newsletter:"
+msgstr ""
+
+#: page-contact.php:30
+msgid "Talk"
+msgstr ""
+
+#: frontpage.php:82
+msgid "Technical SEO Improvements"
+msgstr ""
+
+#. Name of the theme
+msgid "Teraformed Theme"
+msgstr ""
+
+#: footer.php:47
+msgid "Terms and conditions"
+msgstr ""
+
+#: frontpage.php:26
+msgid "The Agency that meets"
+msgstr ""
+
+#: frontpage.php:253
+msgid ""
+"The cost may range anywhere from $3,000 to $100,000 depending on the "
+"complexity of the design, amount of unique pages, the products, and the "
+"designer's functionality. Naturally, websites that are cost efficient tend "
+"to be more simplistic and straightforward."
+msgstr ""
+
+#: page-SEO.php:82
+msgid ""
+"The key factors in improving conversions is ensuring that the landing pages "
+"are well-designed, fast, and relevant."
+msgstr ""
+
+#: frontpage.php:266
+msgid ""
+"The main goal of SEO is to grow your business organically, which in long "
+"term results in inevitable success."
+msgstr ""
+
+#: page-SEO.php:118
+msgid ""
+"The mobile version of your site is what’s primarily used for ranking and "
+"indexing. Ensuring that your site is fully optimized for mobile is crucial."
+msgstr ""
+
+#: page-webDevelopment.php:39
+msgid "the power of "
+msgstr ""
+
+#: page-privacy-policy.php:52
+msgid ""
+"These websites may collect data about you, use cookies, embed additional "
+"third-party tracking, and monitor your interaction with that embedded "
+"content, including tracking your interaction with the embedded content if "
+"you have an account and are logged in to that website."
+msgstr ""
+
+#: page-services.php:26
+msgid "This is "
+msgstr ""
+
+#: page-SEO.php:38
+msgid "To "
+msgstr ""
+
+#: page-SEO.php:101
+msgid ""
+"Trust comes from having transparent business practices, clear contact "
+"information, secure websites (SSL certificates), and positive reviews. User "
+"trust is an increasingly important ranking factor."
+msgstr ""
+
+#: frontpage.php:227
+msgid "uestions"
+msgstr ""
+
+#: frontpage.php:144
+msgid "Understanding "
+msgstr ""
+
+#: page-SEO.php:63
+msgid ""
+"Unlike the paid traffic, which stops when the budget is cut, organic traffic "
+"builds over time and offers sustainable growth. SEO strategies, though "
+"slower to show results, often result in long-term benefits with ongoing "
+"visibility."
+msgstr ""
+
+#: page-webDevelopment.php:227 frontpage.php:393 page-digitalMarketing.php:202
+#: page-SEO.php:235 single.php:104
+msgid "View all"
+msgstr ""
+
+#: page-SEO.php:42
+msgid "View Our Portfolio"
+msgstr ""
+
+#: page-portfoliomain.php:62
+msgid "View Project"
+msgstr ""
+
+#: page-webDevelopment.php:43 page-digitalMarketing.php:42
+msgid "View works"
+msgstr ""
+
+#: single-portfolio.php:79
+msgid "Visit website"
+msgstr ""
+
+#: page-privacy-policy.php:81
+msgid ""
+"Visitor comments may be checked through an automated spam detection service."
+msgstr ""
+
+#: frontpage.php:199
+msgid "We"
+msgstr ""
+
+#: frontpage.php:30
+msgid ""
+"We at Apex Digital are honored to partake in the success of every business "
+"we have worked with."
+msgstr ""
+
+#: page-webDevelopment.php:62
+msgid ""
+"We at Apex Digital offer transparent pricing with custom digital solutions "
+"that meet your objective and budget."
+msgstr ""
+
+#: page-SEO.php:136
+msgid ""
+"We believe in boosting your online presence and improving search rankings "
+"with targeted, effective strategies."
+msgstr ""
+
+#: page-webDevelopment.php:129
+msgid ""
+"We believe in creating in terms of user experience, functionality, and long-"
+"term value."
+msgstr ""
+
+#: page-services.php:66
+msgid ""
+"We believe in optimizing not only to look great on paper, but to bring "
+"results and growth as well."
+msgstr ""
+
+#: page-services.php:51
+msgid "We believe that your website is the heart of your online presence."
+msgstr ""
+
+#: page-webDevelopment.php:40
+msgid ""
+"We believe that your website is the heart of your online presence. That’s "
+"why we offer professional website design services that are will be made into "
+"your specific needs and goals."
+msgstr ""
+
+#: page-SEO.php:202
+msgid ""
+"We build high-quality backlinks and implement off-page SEO strategies that "
+"increase your website’s authority and credibility in the eyes of search "
+"engines."
+msgstr ""
+
+#: page-webDevelopment.php:177
+msgid ""
+"We build the website using the latest technologies, ensuring it’s fully "
+"functional, secure, and tested across devices and browsers."
+msgstr ""
+
+#: frontpage.php:129
+msgid "WE Handle"
+msgstr ""
+
+#: page-SEO.php:166
+msgid ""
+"We identify the most relevant and high-traffic keywords for your business, "
+"developing a customized SEO strategy that targets your specific audience."
+msgstr ""
+
+#: frontpage.php:74
+msgid ""
+"We know the feeling when you were promised something and not delivered, but "
+"what we could always deliver is transparency."
+msgstr ""
+
+#: page-webDevelopment.php:195
+msgid ""
+"We launch your site and offer ongoing support, including hosting, updates, "
+"and maintenance, to ensure it continues to perform at its best."
+msgstr ""
+
+#: page-digitalMarketing.php:136
+msgid ""
+"We listen & learn about your business & goals as we plan the outcome of your "
+"project together."
+msgstr ""
+
+#: page-SEO.php:184
+msgid ""
+"We optimize your website’s on-page elements such as meta tags, content, "
+"internal linking, and image optimization to boost its visibility in search "
+"engines."
+msgstr ""
+
+#: page-webDevelopment.php:113
+msgid ""
+"We provide secured hosting backed by SSDs, content delivery networks, and "
+"automated updates for faster load times. 24/7 Support ready to assist you at "
+"any given time."
+msgstr ""
+
+#: page-webDevelopment.php:141
+msgid ""
+"We start with a deep understanding of your goals and requirements, ensuring "
+"we align with your business vision and objectives."
+msgstr ""
+
+#: page-SEO.php:148
+msgid ""
+"We start with an in-depth audit of your website’s current SEO performance, "
+"identifying strengths, weaknesses, and opportunities for improvement."
+msgstr ""
+
+#: frontpage.php:76
+msgid "We take care of all your SEO needs."
+msgstr ""
+
+#: page-digitalMarketing.php:151
+msgid "We Then "
+msgstr ""
+
+#: page-digitalMarketing.php:77
+msgid ""
+"We will create compelling ads that leverage current trends. We'll help you "
+"with the copy and all creatives."
+msgstr ""
+
+#: frontpage.php:183
+msgid ""
+"We will handle all the things related to PPC for you and help you devise a "
+"winning strategy for your ads."
+msgstr ""
+
+#: frontpage.php:145
+msgid ""
+"We will hop on a call where we can freely discuss the vision that you have "
+"and let us know your targeted audience. This will allow us to form a solid "
+"plan for your goals."
+msgstr ""
+
+#: page-services.php:50
+msgid "Web "
+msgstr ""
+
+#: page-webDevelopment.php:39
+msgid "web design"
+msgstr ""
+
+#: frontpage.php:134
+msgid "Web Design "
+msgstr ""
+
+#: frontpage.php:240
+msgid ""
+"Web design and development mainly includes building a wireframe, customer, "
+"and market research to finalize a website that matches the brand's vision "
+"and identity."
+msgstr ""
+
+#. Name of the template
+#: page-webDevelopment.php:2
+msgid "Web Development"
+msgstr ""
+
+#: page-webDevelopment.php:222 page-digitalMarketing.php:197 page-SEO.php:230
+msgid "Web Development Portfolio"
+msgstr ""
+
+#: page-webDevelopment.php:24
+msgid "Website "
+msgstr ""
+
+#: page-SEO.php:99
+msgid ""
+"Websites with deep understanding of their subject matter are going to rank "
+"higher. This means creating content by experts, showcasing credentials, and "
+"providing in-depth, accurate information."
+msgstr ""
+
+#: frontpage.php:163
+msgid ""
+"We’ll launch your website and ensure it’s optimized for search engines. Plus,"
+" we’ll provide guidance on digital marketing and content management so your "
+"business continues to grow."
+msgstr ""
+
+#: page-services.php:26
+msgid "what"
+msgstr ""
+
+#: frontpage.php:233
+msgid "What are web design and development services?"
+msgstr ""
+
+#: frontpage.php:285
+msgid "What is PPC and how does it work?"
+msgstr ""
+
+#: page-privacy-policy.php:73
+msgid "What Rights You Have Over Your Data"
+msgstr ""
+
+#: page-privacy-policy.php:26
+msgid ""
+"When visitors leave comments on the site we collect the data shown in the "
+"comments form, and also the visitor's IP address and browser user agent "
+"string to help spam detection."
+msgstr ""
+
+#: page-services.php:112
+msgid "when you are"
+msgstr ""
+
+#: page-privacy-policy.php:80
+msgid "Where Your Data Is Sent"
+msgstr ""
+
+#: page-digitalMarketing.php:109
+msgid ""
+"Wheter you just started your business or you are already have high budget, "
+"We at Apex Digital are here to help out businesses of any size."
+msgstr ""
+
+#: page-privacy-policy.php:18
+msgid "Who We Are"
+msgstr ""
+
+#: page-privacy-policy.php:58
+msgid "Who We Share Your Data With"
+msgstr ""
+
+#: frontpage.php:298
+msgid "Why do you need PPC services?"
+msgstr ""
+
+#: page-webDevelopment.php:156
+msgid "Wireframing & Prototyping"
+msgstr ""
+
+#: page-digitalMarketing.php:38
+msgid "Work Specifics"
+msgstr ""
+
+#. Author of the theme
+msgid "Your Name"
+msgstr ""
+
+#: page-SEO.php:119
+msgid ""
+"Your website’s functionality plays a major role in the SEO success. Search "
+"engines reward sites that are easy to navigate, completely functional, and "
+"free of errors."
+msgstr ""
